@@ -4,4 +4,5 @@ work/1688_match/batch_images/
 work/1688_match/*.json
 work/1688_match/*.png
 work/1688_match/__pycache__/
+work/1688_match/node_modules
 *.inspect.ndjson
