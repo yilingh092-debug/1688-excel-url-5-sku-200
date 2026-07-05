@@ -1,4 +1,5 @@
 .DS_Store
+.tools/
 outputs/
 work/1688_match/batch_images/
 work/1688_match/*.json
